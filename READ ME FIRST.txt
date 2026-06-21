@@ -1,0 +1,42 @@
+========================================
+   eReader  —  make your Windows app
+========================================
+
+You do this ONCE, on a Windows PC (your Surface is perfect).
+You end up with a single file -- ereader.exe -- that you can copy to
+ANY Windows computer and just double-click. No internet needed to run it.
+
+----------------------------------------
+STEP 1  -  Install Python  (one time, ~2 min)
+----------------------------------------
+1. Go to:  https://www.python.org/downloads/windows/
+2. Download "Windows installer (64-bit)"   <-- the 64-bit one (important:
+   this is what makes the .exe work on every Windows PC).
+3. Run it. On the FIRST screen, TICK the box
+   "Add python.exe to PATH", then click "Install Now".
+
+----------------------------------------
+STEP 2  -  Build the app  (~3 min, mostly waiting)
+----------------------------------------
+1. Copy this whole folder onto the Windows PC (USB stick, etc.).
+2. Double-click:   build_windows.bat
+3. Wait. When it says DONE, your app is here:
+        dist\ereader.exe
+
+----------------------------------------
+STEP 3  -  Use it  /  share it
+----------------------------------------
+- Double-click  ereader.exe  to start reading.
+- That ONE ereader.exe file is all anyone needs -- email it, put it on a
+  USB stick. It runs by itself on any Windows 10 / 11 PC.
+
+NOTES
+- The first time it runs, Windows may say "Windows protected your PC."
+  Click "More info" -> "Run anyway". (That only appears because the app
+  isn't signed with a paid certificate. It's safe.)
+- A small black window opens with the app -- keep it open while reading,
+  close it to quit.
+- It comes with "Alice in Wonderland." Add your own books with the
+  "Add a book" button inside the app (PDF, EPUB, or a web link).
+
+(Technical detail is in WINDOWS_BUILD.md.)

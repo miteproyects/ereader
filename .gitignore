@@ -1,0 +1,7 @@
+.venv/
+.build-venv/
+build/
+dist/
+__pycache__/
+ereader-data/
+*.pyc

@@ -1,0 +1,12 @@
+# Runtime dependencies for the ereader Windows build.
+# Top-level packages are pinned to versions tested on macOS (2026-06);
+# pip resolves the transitive deps for whichever Windows arch you build on.
+fastapi==0.136.3
+uvicorn==0.48.0
+httpx==0.28.1
+pymupdf==1.27.2.3
+trafilatura==2.0.0
+python-multipart==0.0.29
+
+# Build tool (6.10+ supports Windows ARM64 / Snapdragon).
+pyinstaller>=6.10,<7
